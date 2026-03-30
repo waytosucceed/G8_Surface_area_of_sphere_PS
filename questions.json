@@ -1,0 +1,132 @@
+{
+  "heading": "G8_Surface area of sphere",
+  "topics": [
+    {
+      "heading": "Surface area of sphere",
+      "questions": [
+
+{
+  "questionNo": 1,
+  "question": ["The diameter of a sphere is 4 cm. Its surface area = ? "],
+  "options": [
+    { "textParts": [{"fraction": {"numerator": "308", "denominator": "7"}}, " cm²"] },
+    { "textParts": [{"fraction": {"numerator": "352", "denominator": "7"}}, " cm²"] },
+    { "textParts": [{"fraction": {"numerator": "416", "denominator": "7"}}, " cm²"] },
+    { "textParts": [{"fraction": {"numerator": "364", "denominator": "7"}}, " cm²"] }
+  ],
+  "answer": 1
+},
+  {
+    "questionNo": 2,
+    "question": ["The surface area of the following sphere is <br> <img width = '20%' src =  './assests/images/question/2.png' ><br> ",{"fraction": {"numerator": "______", "denominator": "______"}}, "cm². "],
+    "input": ["",""],
+    "answer": [ "2200", "7"]
+  },
+  {
+    "questionNo": 3,
+    "question": ["The curved surface area of the following hemisphere is <br> <img width = '20%' src =  './assests/images/question/3.png' ><br> ",{"fraction": {"numerator": "______", "denominator": "______"}}, "cm²."],
+    "input": ["",""],
+    "answer": ["1584","7"]
+  },
+  {
+    "questionNo": 4,
+    "question": ["The total surface area of the following hemisphere is (Use π = 3.14)<br> <img width = '20%' src =  './assests/images/question/4.png' ><br> ______ cm²."],
+    "input": [""],
+    "answer": ["3768"]
+  },
+  {
+    "questionNo": 5,
+    "question": ["If surface area of a sphere = 200.96 cm², then radius = ? (Use π = 3.14)"],
+    "options": [
+      { "text": "4 cm" },
+      { "text": "5 cm" },
+      { "text": "3 cm" },
+      { "text": "2 cm" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 6,
+    "question": ["The surface area of a sphere is 616 cm². Its diameter = ?"],
+    "options": [
+      { "text": "7 cm" },
+      { "text": "14 cm" },
+      { "text": "3.5 cm" },
+      { "text": "21 cm" }
+    ],
+    "answer": 1
+  },
+  {
+  "questionNo": 7,
+  "question": ["A cricket ball has radius 2.5 cm. Find its surface area."],
+  "options": [
+    { "textParts": [{"fraction": {"numerator": "550", "denominator": "7"}}, " cm²"] },
+    { "textParts": [{"fraction": {"numerator": "454", "denominator": "7"}}, " cm²"] },
+    { "textParts": [{"fraction": {"numerator": "432", "denominator": "7"}}, " cm²"] },
+    { "textParts": [{"fraction": {"numerator": "554", "denominator": "7"}}, " cm²"] }
+  ],
+  "answer": 0
+},
+  {
+    "questionNo": 8,
+    "question": ["The surface area of the following sphere is <br> <img width = '20%' src =  './assests/images/question/5.png' ><br>  ", {"fraction": {"numerator": "______", "denominator": "______"}}, "cm²."],
+    "input": ["",""],
+    "answer": [ "792", "7"]
+  },
+  {
+    "questionNo": 9,
+    "question": ["The surface area of a hemispherical-shaped bowl is <br> <img width = '20%' src =  './assests/images/question/6.png' ><br>  ", {"fraction": {"numerator": "______", "denominator": "______"}}, "cm²."],
+    "input": ["",""],
+    "answer": [ "3564", "7"]
+  },
+  {
+    "questionNo": 10,
+    "question": ["A medicine capsule is in the shape of a hemisphere of radius 3.5 cm. Find Total Surface Area. (Use π = 3.14)"],
+    "options": [
+      { "text": "110.525 cm²" },
+      { "text": "118.395 cm²" },
+      { "text": "120.235 cm²" },
+      { "text": "115.395 cm²" }
+    ],
+    "answer": 3
+  },
+  {
+    "questionNo": 11,
+    "question": ["A water tank is spherical with a diameter 6 m. Find its surface area."],
+    "options": [
+      { "text": "113.14 m²" },
+      { "text": "152.23 m²" },
+      { "text": "178.36 m²" },
+      { "text": "90.25 m²" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": ["The Curved Surface Area of a hemispherical bowl is 308 cm². <br>Its radius = ______ cm. "],
+    "input": [""],
+    "answer": ["7"]
+  },
+  {
+    "questionNo": 13,
+    "question": ["The Total Surface Area of a hemispherical bowl with a lid is 462 cm².<br> Its diameter = ______ cm. "],
+    "input": [""],
+    "answer": ["14"]
+  },
+  {
+    "questionNo": 14,
+    "question": ["The dome of a temple is hemispherical with radius 7 m.<br> The curved surface area = ______ m². "],
+    "input": [""],
+    "answer": ["308"]
+  },
+  {
+    "questionNo": 15,
+    "question": ["A sphere has a surface area 314 cm². <br>Its diameter = ______ cm<br>(Use π = 3.14)"],
+    "input": [""],
+    "answer": ["10"]
+  }
+]
+
+    }
+  ]
+}
